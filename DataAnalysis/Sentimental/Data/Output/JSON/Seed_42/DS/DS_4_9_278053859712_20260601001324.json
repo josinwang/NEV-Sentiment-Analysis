@@ -1,0 +1,16 @@
+{
+    "DSID": 9,
+    "seed": "42",
+    "video_id": "BV1BjHKzHEMc",
+    "title": "“维修成本太高?国产新能源汽车被修车店老板狂喷”",
+    "description": "修车店老板怒喷国产新能源:零件贵又乱,不如特斯拉?”",
+    "tags": "特斯拉,汽车,电车,记录,新能源汽车,成本,高能,维修零件",
+    "comment_id": "278053859712",
+    "comment": "第一次造车没有偷工减料的经验",
+    "proc_ds": false,
+    "json_output": {
+        "validity": false,
+        "invalid_reason": "评论未提及具体汽车品牌，无法确定评价品牌",
+        "analysis_result": []
+    }
+}

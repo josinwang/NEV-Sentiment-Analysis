@@ -1,0 +1,3 @@
+﻿DSID,seed,video_id,title,description,tags,comment_id,comment,proc_ds,json_output
+4,42,BV1YooHYYEhD,为什么中国交通环境差?开车累?深度解析,-,"驾驶,交通,汽车,开车,新能源,交规,城市规划,深度解析,防御性驾驶,阿B车友俱乐部,阿B车友俱乐部3.0",275145236977,"别抱怨什么电动车,三轮车上路乱窜了,非机动车道,人行道上停满了机动车你让别人往哪开",False,"{""validity"": false, ""invalid_reason"": ""评论内容为对交通状况的抱怨，未涉及任何汽车品牌/车型的具体评价"", ""analysis_result"": []}"
+3,42,BV15YRkYXESu,吉利银河之新能源最好的设计!,-,"汽车,新能源,吉利银河",258976346817,"你知不知道多数充电桩路边都没有的,都是在车位里后面的",False,"{""validity"": false, ""invalid_reason"": ""评论仅提及充电桩位置，未涉及任何汽车品牌/车型的具体评价"", ""analysis_result"": []}"

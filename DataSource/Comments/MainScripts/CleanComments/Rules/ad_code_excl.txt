@@ -1,0 +1,108 @@
+# ---------------------------------------------------
+# 定义推广词排除清单（从推广词列表中排除）
+# ---------------------------------------------------
+##### Direct match - Common
+huawei
+xiaomi
+xpeng
+tesla
+apple
+smart
+model
+macan
+burbo
+super
+ultra
+maxrs
+asimo
+fmvss
+acqua
+l6emi
+l6max
+maxrs
+dfmea
+evija
+usaid
+usbid
+##### Direct match - Model
+model3
+modely
+c63rs6
+mona03
+miniev
+es300h
+ct200h
+c260l
+v90cc
+e300l
+##### Group match for unit
+# ^\d+          -> Start with digit (one or more)
+# ()$           -> End with kw/km/kwh/nm/..
+^\d+(wkm)$
+^\d+(kwh)$
+^\d+(kw)$
+^\d+(km)$
+^\d+(kg)$
+^\d+(kv)$
+^\d+(nm)$
+^\d+(mm)$
+^\d+(ml)$
+^\d+(cm)$
+^\d+(m)$
+^\d+(w)$
+^\d+(g)$
+^\d+(h)$
+^\d+(v)$
+^\d+(a)$
+^\d+(p)$
+^\d+(t)$
+^\d+(d)$
+^\d+(l)$
+^\d+(r)$
+##### Group match for brand - start with
+^(z9gt)\d+$
+^(atto)\d+$
+^(dmi)\d+$
+^(suv)\d+$
+^(mpv)\d+$
+^(fsd)\d+$
+^(ads)\d+$
+^(gls)\d+$
+^(ca)\d+$
+^(cc)\d+$
+^(es)\d+$
+^(ev)\d+$
+^(su)\d+$
+^(lx)\d+$
+^(lc)\d+$
+^(nx)\d+$
+^(cr)\d+$
+^(g6)\d+$
+^(ht)\d+$
+^(ea)\d+$
+^(eπ)\d+$
+^(gs)\d+$
+^(rx)\d+$
+^(xc)\d+$
+^(s)\d+$
+^(l)\d+$
+##### Group match for brand - end with
+^\d+(plus)$
+^\d+(mini)$
+^\d+(emp)$
+^\d+(pro)$
+^\d+(dmi)$
+^\d+(max)$
+^\d+(gt3)$
+^\d+(cc)$
+^\d+(gt)$
+^\d+(fr)$
+^\d+(li)$
+^\d+(ev)$
+^\d+(vs)$
+^\d+(v6)$
+^\d+(v8)$
+##### Others
+^\d+(ota)$
+^\d+(pk)$
+^(aeb)\d+$

@@ -1,0 +1,16 @@
+{
+    "DSID": 3,
+    "seed": "42",
+    "video_id": "BV15YRkYXESu",
+    "title": "吉利银河之新能源最好的设计!",
+    "description": "-",
+    "tags": "汽车,新能源,吉利银河",
+    "comment_id": "258976346817",
+    "comment": "你知不知道多数充电桩路边都没有的,都是在车位里后面的",
+    "proc_ds": false,
+    "json_output": {
+        "validity": false,
+        "invalid_reason": "评论仅提及充电桩位置，未涉及任何汽车品牌/车型的具体评价",
+        "analysis_result": []
+    }
+}

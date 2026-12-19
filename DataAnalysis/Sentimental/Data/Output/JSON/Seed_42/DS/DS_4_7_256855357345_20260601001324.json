@@ -1,0 +1,16 @@
+{
+    "DSID": 7,
+    "seed": "42",
+    "video_id": "BV1D3QnY2E9F",
+    "title": "小鹏充电桩打人至轻伤",
+    "description": "-",
+    "tags": "汽车,新能源汽车,小鹏",
+    "comment_id": "256855357345",
+    "comment": "看标题我还以为漏电被电了",
+    "proc_ds": false,
+    "json_output": {
+        "validity": false,
+        "invalid_reason": "评论仅表达对视频标题的误解，未涉及任何汽车品牌或车型的具体评价",
+        "analysis_result": []
+    }
+}

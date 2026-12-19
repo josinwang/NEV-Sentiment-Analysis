@@ -1,0 +1,32 @@
+{
+    "DSID": 122890,
+    "seed": "12",
+    "video_id": "BV1Acg8zhEJS",
+    "title": "比亚迪倒数第一,车主狂欢,到底什么情况",
+    "description": "比亚迪倒数第一,车主狂欢,到底什么情况#比亚迪 #汽车零整比",
+    "tags": "比亚迪,车主,新能源汽车",
+    "comment_id": "269486875824",
+    "comment": "比亚迪不高端,但真实惠。",
+    "proc_ds": false,
+    "json_output": {
+        "validity": true,
+        "invalid_reason": null,
+        "analysis_result": [
+            {
+                "brand": "比亚迪",
+                "model": null,
+                "aspect": "品牌口碑",
+                "sentiment": "负向",
+                "evidence": "不高端"
+            },
+            {
+                "brand": "比亚迪",
+                "model": null,
+                "aspect": "价格",
+                "sentiment": "正向",
+                "evidence": "真实惠"
+            }
+        ]
+    },
+    "reasoning_content": "我们被要求输出JSON，不要额外文字。首先判断评论有效性。用户评论：\"比亚迪不高端,但真实惠。\" 这是对比亚迪品牌的评价，涉及品牌口碑（不高端）和价格（真实惠）。所以有效评论。需要提取品牌、维度、情感。品牌是比亚迪，车型未提及，所以model为null。有两个方面：一个是品牌口碑（不高端），一个是价格（实惠）。情感判断：\"不高端\"是负向评价，针对品牌口碑；\"真实惠\"是正向评价，针对价格。证据词：\"不高端\"和\"真实惠\"分别作为证据。所以analysis_result数组有两个元素。确保没有重复。输出JSON。\n\n最终输出：\n{\n  \"validity\": true,\n  \"invalid_reason\": null,\n  \"analysis_result\": [\n    {\n      \"brand\": \"比亚迪\",\n      \"model\": null,\n      \"aspect\": \"品牌口碑\",\n      \"sentiment\": \"负向\",\n      \"evidence\": \"不高端\"\n    },\n    {\n      \"brand\": \"比亚迪\",\n      \"model\": null,\n      \"aspect\": \"价格\",\n      \"sentiment\": \"正向\",\n      \"evidence\": \"真实惠\"\n    }\n  ]\n}"
+}

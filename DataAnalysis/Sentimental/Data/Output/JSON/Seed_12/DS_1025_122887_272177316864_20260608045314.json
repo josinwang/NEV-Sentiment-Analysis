@@ -1,0 +1,25 @@
+{
+    "DSID": 122887,
+    "seed": "12",
+    "video_id": "BV1qk3Xz9Epe",
+    "title": "小米YU7爆火,揭露一个残酷真相:中国汽车正走向和房产相同的道路......【毯叔盘钱】",
+    "description": "从小米YU7爆火中,你看到了什么?",
+    "tags": "BBA,汽车,比亚迪,新能源,国产车,买车,中国汽车,油车,小米YU7,bilibili 哔看新车",
+    "comment_id": "272177316864",
+    "comment": "帅哭我了[大哭]",
+    "proc_ds": false,
+    "json_output": {
+        "validity": true,
+        "invalid_reason": null,
+        "analysis_result": [
+            {
+                "brand": "小米",
+                "model": "YU7",
+                "aspect": "外观",
+                "sentiment": "正向",
+                "evidence": "帅哭我了"
+            }
+        ]
+    },
+    "reasoning_content": "我们被要求输出JSON。评论是：\"帅哭我了[大哭]\"。这似乎是关于小米YU7的评价，表达了对车辆外观的极度喜爱。\"帅哭我了\"表示外观非常帅气，让人感动到哭。这显然是正向评价。根据上下文，视频标题提到小米YU7，描述也提到小米YU7，标签有小米YU7，所以品牌是小米，车型是YU7。评价维度是外观。情感是正向。证据词可以是\"帅哭我了\"。因此有效。\n\n分析结果只包含一个条目。"
+}

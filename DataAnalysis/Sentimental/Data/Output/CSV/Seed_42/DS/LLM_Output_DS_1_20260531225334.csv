@@ -1,0 +1,3 @@
+﻿DSID,seed,video_id,title,description,tags,comment_id,comment,proc_ds,json_output
+1,42,BV1D7RXYCEFK,第一视角 全新大众ID.3提车 好看 好开 行驶品质非常出色的一辆代步电车 价格也实惠,,"汽车,第一视角,大众,电动车,ID3,汽车测评,新能源车,大众ID,大众ID3",259628629856,极其好开[脱单doge],False,"{""validity"": true, ""invalid_reason"": null, ""analysis_result"": [{""brand"": ""大众"", ""model"": ""ID.3"", ""aspect"": ""操控"", ""sentiment"": ""正向"", ""evidence"": ""极其好开""}]}"
+2,42,BV1WTZfYxEvg,比亚迪“全民空悬”马上来,-,"比亚迪,新能源汽车,比亚迪汉",258556758289,长得太随意了,False,"{""validity"": true, ""invalid_reason"": null, ""analysis_result"": [{""brand"": ""比亚迪"", ""model"": ""汉"", ""aspect"": ""外观"", ""sentiment"": ""负向"", ""evidence"": ""长得太随意了""}]}"

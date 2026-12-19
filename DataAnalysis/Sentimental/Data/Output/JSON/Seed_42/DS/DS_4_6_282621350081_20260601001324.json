@@ -1,0 +1,24 @@
+{
+    "DSID": 6,
+    "seed": "42",
+    "video_id": "BV11F27BuExa",
+    "title": "比亚迪工信部又又又申报新车!秦Max、海豹06Max、海豹07ev,240kw电机是个什么东东?",
+    "description": "-",
+    "tags": "新能源汽车,汽车,比亚迪",
+    "comment_id": "282621350081",
+    "comment": "迪子的产品线好乱,我已经有些搞不清楚了[捂脸]海洋网和王朝网对应的车型搞不清楚PRO,PLUS,L,这又来了个MAX[笑哭]",
+    "proc_ds": false,
+    "json_output": {
+        "validity": true,
+        "invalid_reason": null,
+        "analysis_result": [
+            {
+                "brand": "比亚迪",
+                "model": null,
+                "aspect": "品牌",
+                "sentiment": "负向",
+                "evidence": "产品线好乱"
+            }
+        ]
+    }
+}

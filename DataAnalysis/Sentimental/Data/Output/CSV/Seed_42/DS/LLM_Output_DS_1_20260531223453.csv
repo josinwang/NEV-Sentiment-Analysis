@@ -1,0 +1,2 @@
+﻿DSID,seed,video_id,title,description,tags,comment_id,comment,proc_ds,json_output
+500,42,BV1HEW3zVECJ,"尚界 H5 真的卖爆?!小订车主直呼超值,尚界 H5 ADS4城区实测!","尚界 H5 真的卖爆?!小订车主直呼超值,尚界 H5 ADS4城区实测!","汽车,新能源,辅助驾驶,华为ADS,鸿蒙智行,阿B车友俱乐部,尚界,ADS4,尚界H5",276532172816,"准车主群都在骂,不降价等死吧",False,"{""validity"": true, ""invalid_reason"": null, ""analysis_result"": [{""brand"": ""尚界"", ""model"": ""H5"", ""aspect"": ""价格"", ""sentiment"": ""负向"", ""evidence"": ""不降价等死吧""}]}"
